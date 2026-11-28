@@ -10,9 +10,9 @@
   "slot": "morning"
  },
  "status": {
-  "scans": 926,
-  "lastScanAt": "2026-11-28T19:45:15.882Z",
-  "lastOkAt": "2026-11-28T19:45:15.882Z",
+  "scans": 927,
+  "lastScanAt": "2026-11-28T20:00:16.051Z",
+  "lastOkAt": "2026-11-28T20:00:16.051Z",
   "errors": 0,
   "errorAlertSent": false,
   "lastError": null
@@ -3615,6 +3615,116 @@
     {
      "at": "2026-11-28T00:58:02.744Z",
      "price": 60
+    }
+   ]
+  },
+  {
+   "id": "2026-12-01|morning|2026-11-28T20:00:16.051Z",
+   "date": "2026-12-01",
+   "period": "morning",
+   "time": "07:09",
+   "from": "07:09",
+   "to": "14:00",
+   "cur": "€",
+   "baseline": false,
+   "releasedAt": "2026-11-28T20:00:16.051Z",
+   "notBefore": "2026-11-28T19:45:15.882Z",
+   "firstSeenAt": "2026-11-28T20:00:16.051Z",
+   "lastSeenAt": "2026-11-28T20:00:16.051Z",
+   "closedAt": null,
+   "closedReason": null,
+   "prices": [
+    {
+     "at": "2026-11-28T20:00:16.051Z",
+     "price": 60
+    }
+   ]
+  },
+  {
+   "id": "2026-12-01|afternoon|2026-11-28T20:00:16.051Z",
+   "date": "2026-12-01",
+   "period": "afternoon",
+   "time": "14:00",
+   "from": "14:00",
+   "to": "21:09",
+   "cur": "€",
+   "baseline": false,
+   "releasedAt": "2026-11-28T20:00:16.051Z",
+   "notBefore": "2026-11-28T19:45:15.882Z",
+   "firstSeenAt": "2026-11-28T20:00:16.051Z",
+   "lastSeenAt": "2026-11-28T20:00:16.051Z",
+   "closedAt": null,
+   "closedReason": null,
+   "prices": [
+    {
+     "at": "2026-11-28T20:00:16.051Z",
+     "price": 70
+    }
+   ]
+  },
+  {
+   "id": "2026-12-02|morning|2026-11-28T20:00:16.051Z",
+   "date": "2026-12-02",
+   "period": "morning",
+   "time": "07:09",
+   "from": "07:09",
+   "to": "14:00",
+   "cur": "€",
+   "baseline": false,
+   "releasedAt": "2026-11-28T20:00:16.051Z",
+   "notBefore": "2026-11-28T19:45:15.882Z",
+   "firstSeenAt": "2026-11-28T20:00:16.051Z",
+   "lastSeenAt": "2026-11-28T20:00:16.051Z",
+   "closedAt": null,
+   "closedReason": null,
+   "prices": [
+    {
+     "at": "2026-11-28T20:00:16.051Z",
+     "price": 60
+    }
+   ]
+  },
+  {
+   "id": "2026-12-02|afternoon|2026-11-28T20:00:16.051Z",
+   "date": "2026-12-02",
+   "period": "afternoon",
+   "time": "14:00",
+   "from": "14:00",
+   "to": "21:09",
+   "cur": "€",
+   "baseline": false,
+   "releasedAt": "2026-11-28T20:00:16.051Z",
+   "notBefore": "2026-11-28T19:45:15.882Z",
+   "firstSeenAt": "2026-11-28T20:00:16.051Z",
+   "lastSeenAt": "2026-11-28T20:00:16.051Z",
+   "closedAt": null,
+   "closedReason": null,
+   "prices": [
+    {
+     "at": "2026-11-28T20:00:16.051Z",
+     "price": 60
+    }
+   ]
+  },
+  {
+   "id": "2026-12-08|afternoon|2026-11-28T20:00:16.051Z",
+   "date": "2026-12-08",
+   "period": "afternoon",
+   "time": "14:00",
+   "from": "14:00",
+   "to": "21:09",
+   "cur": "€",
+   "baseline": false,
+   "releasedAt": "2026-11-28T20:00:16.051Z",
+   "notBefore": "2026-11-28T19:45:15.882Z",
+   "firstSeenAt": "2026-11-28T20:00:16.051Z",
+   "lastSeenAt": "2026-11-28T20:00:16.051Z",
+   "closedAt": null,
+   "closedReason": null,
+   "prices": [
+    {
+     "at": "2026-11-28T20:00:16.051Z",
+     "price": 55
     }
    ]
   }
