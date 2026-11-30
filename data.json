@@ -10,9 +10,9 @@
   "slot": "morning"
  },
  "status": {
-  "scans": 1111,
-  "lastScanAt": "2026-11-30T16:05:18.334Z",
-  "lastOkAt": "2026-11-30T16:05:18.334Z",
+  "scans": 1112,
+  "lastScanAt": "2026-11-30T16:20:18.366Z",
+  "lastOkAt": "2026-11-30T16:20:18.366Z",
   "errors": 0,
   "errorAlertSent": false,
   "lastError": null
@@ -4400,7 +4400,7 @@
    "releasedAt": "2026-11-30T09:03:59.050Z",
    "notBefore": "2026-11-30T08:48:58.467Z",
    "firstSeenAt": "2026-11-30T09:03:59.050Z",
-   "lastSeenAt": "2026-11-30T16:05:18.334Z",
+   "lastSeenAt": "2026-11-30T16:20:18.366Z",
    "closedAt": null,
    "closedReason": null,
    "prices": [
@@ -4427,6 +4427,10 @@
     {
      "at": "2026-11-30T11:49:42.653Z",
      "price": 80
+    },
+    {
+     "at": "2026-11-30T16:20:18.366Z",
+     "price": 70
     }
    ]
   },
@@ -4506,7 +4510,7 @@
    "releasedAt": "2026-11-30T10:49:42.319Z",
    "notBefore": "2026-11-30T10:49:01.958Z",
    "firstSeenAt": "2026-11-30T10:49:42.319Z",
-   "lastSeenAt": "2026-11-30T16:05:18.334Z",
+   "lastSeenAt": "2026-11-30T16:20:18.366Z",
    "closedAt": null,
    "closedReason": null,
    "prices": [
@@ -4528,7 +4532,7 @@
    "releasedAt": "2026-11-30T10:49:42.319Z",
    "notBefore": "2026-11-30T10:49:01.958Z",
    "firstSeenAt": "2026-11-30T10:49:42.319Z",
-   "lastSeenAt": "2026-11-30T16:05:18.334Z",
+   "lastSeenAt": "2026-11-30T16:20:18.366Z",
    "closedAt": null,
    "closedReason": null,
    "prices": [
@@ -4550,7 +4554,7 @@
    "releasedAt": "2026-11-30T10:49:42.319Z",
    "notBefore": "2026-11-30T10:49:01.958Z",
    "firstSeenAt": "2026-11-30T10:49:42.319Z",
-   "lastSeenAt": "2026-11-30T16:05:18.334Z",
+   "lastSeenAt": "2026-11-30T16:20:18.366Z",
    "closedAt": null,
    "closedReason": null,
    "prices": [
@@ -4620,7 +4624,7 @@
    "releasedAt": "2026-11-30T10:49:42.319Z",
    "notBefore": "2026-11-30T10:49:01.958Z",
    "firstSeenAt": "2026-11-30T10:49:42.319Z",
-   "lastSeenAt": "2026-11-30T16:05:18.334Z",
+   "lastSeenAt": "2026-11-30T16:20:18.366Z",
    "closedAt": null,
    "closedReason": null,
    "prices": [
@@ -4734,7 +4738,7 @@
    "releasedAt": "2026-11-30T14:19:48.433Z",
    "notBefore": "2026-11-30T14:04:47.667Z",
    "firstSeenAt": "2026-11-30T14:19:48.433Z",
-   "lastSeenAt": "2026-11-30T16:05:18.334Z",
+   "lastSeenAt": "2026-11-30T16:20:18.366Z",
    "closedAt": null,
    "closedReason": null,
    "prices": [
@@ -4778,7 +4782,7 @@
    "releasedAt": "2026-11-30T15:19:48.960Z",
    "notBefore": "2026-11-30T15:04:49.099Z",
    "firstSeenAt": "2026-11-30T15:19:48.960Z",
-   "lastSeenAt": "2026-11-30T16:05:18.334Z",
+   "lastSeenAt": "2026-11-30T16:20:18.366Z",
    "closedAt": null,
    "closedReason": null,
    "prices": [
@@ -4801,8 +4805,8 @@
    "notBefore": "2026-11-30T15:34:49.093Z",
    "firstSeenAt": "2026-11-30T15:49:48.822Z",
    "lastSeenAt": "2026-11-30T16:05:18.334Z",
-   "closedAt": null,
-   "closedReason": null,
+   "closedAt": "2026-11-30T16:20:18.366Z",
+   "closedReason": "sold_out",
    "prices": [
     {
      "at": "2026-11-30T15:49:48.822Z",
@@ -4814,7 +4818,7 @@
  "targetState": {
   "key": "2026-12-06|morning",
   "open": true,
-  "price": 80,
+  "price": 70,
   "everOpen": true,
   "other": false
  }
