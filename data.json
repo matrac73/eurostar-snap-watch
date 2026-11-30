@@ -10,9 +10,9 @@
   "slot": "morning"
  },
  "status": {
-  "scans": 1125,
-  "lastScanAt": "2026-11-30T19:35:22.891Z",
-  "lastOkAt": "2026-11-30T19:35:22.891Z",
+  "scans": 1126,
+  "lastScanAt": "2026-11-30T19:50:23.526Z",
+  "lastOkAt": "2026-11-30T19:50:23.526Z",
   "errors": 0,
   "errorAlertSent": false,
   "lastError": null
@@ -4400,7 +4400,7 @@
    "releasedAt": "2026-11-30T09:03:59.050Z",
    "notBefore": "2026-11-30T08:48:58.467Z",
    "firstSeenAt": "2026-11-30T09:03:59.050Z",
-   "lastSeenAt": "2026-11-30T19:35:22.891Z",
+   "lastSeenAt": "2026-11-30T19:50:23.526Z",
    "closedAt": null,
    "closedReason": null,
    "prices": [
@@ -4536,7 +4536,7 @@
    "releasedAt": "2026-11-30T10:49:42.319Z",
    "notBefore": "2026-11-30T10:49:01.958Z",
    "firstSeenAt": "2026-11-30T10:49:42.319Z",
-   "lastSeenAt": "2026-11-30T19:35:22.891Z",
+   "lastSeenAt": "2026-11-30T19:50:23.526Z",
    "closedAt": null,
    "closedReason": null,
    "prices": [
@@ -4558,7 +4558,7 @@
    "releasedAt": "2026-11-30T10:49:42.319Z",
    "notBefore": "2026-11-30T10:49:01.958Z",
    "firstSeenAt": "2026-11-30T10:49:42.319Z",
-   "lastSeenAt": "2026-11-30T19:35:22.891Z",
+   "lastSeenAt": "2026-11-30T19:50:23.526Z",
    "closedAt": null,
    "closedReason": null,
    "prices": [
@@ -4628,7 +4628,7 @@
    "releasedAt": "2026-11-30T10:49:42.319Z",
    "notBefore": "2026-11-30T10:49:01.958Z",
    "firstSeenAt": "2026-11-30T10:49:42.319Z",
-   "lastSeenAt": "2026-11-30T19:35:22.891Z",
+   "lastSeenAt": "2026-11-30T19:50:23.526Z",
    "closedAt": null,
    "closedReason": null,
    "prices": [
@@ -4742,7 +4742,7 @@
    "releasedAt": "2026-11-30T14:19:48.433Z",
    "notBefore": "2026-11-30T14:04:47.667Z",
    "firstSeenAt": "2026-11-30T14:19:48.433Z",
-   "lastSeenAt": "2026-11-30T19:35:22.891Z",
+   "lastSeenAt": "2026-11-30T19:50:23.526Z",
    "closedAt": null,
    "closedReason": null,
    "prices": [
@@ -4874,6 +4874,28 @@
    "prices": [
     {
      "at": "2026-11-30T17:35:19.327Z",
+     "price": 50
+    }
+   ]
+  },
+  {
+   "id": "2026-12-09|morning|2026-11-30T19:50:23.526Z",
+   "date": "2026-12-09",
+   "period": "morning",
+   "time": "07:09",
+   "from": "07:09",
+   "to": "14:00",
+   "cur": "€",
+   "baseline": false,
+   "releasedAt": "2026-11-30T19:50:23.526Z",
+   "notBefore": "2026-11-30T19:35:22.891Z",
+   "firstSeenAt": "2026-11-30T19:50:23.526Z",
+   "lastSeenAt": "2026-11-30T19:50:23.526Z",
+   "closedAt": null,
+   "closedReason": null,
+   "prices": [
+    {
+     "at": "2026-11-30T19:50:23.526Z",
      "price": 50
     }
    ]
