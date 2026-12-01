@@ -10,9 +10,9 @@
   "slot": "morning"
  },
  "status": {
-  "scans": 1143,
-  "lastScanAt": "2026-11-30T23:50:56.059Z",
-  "lastOkAt": "2026-11-30T23:50:56.059Z",
+  "scans": 1144,
+  "lastScanAt": "2026-12-01T00:05:56.128Z",
+  "lastOkAt": "2026-12-01T00:05:56.128Z",
   "errors": 0,
   "errorAlertSent": false,
   "lastError": null
@@ -4536,7 +4536,7 @@
    "releasedAt": "2026-11-30T10:49:42.319Z",
    "notBefore": "2026-11-30T10:49:01.958Z",
    "firstSeenAt": "2026-11-30T10:49:42.319Z",
-   "lastSeenAt": "2026-11-30T23:50:56.059Z",
+   "lastSeenAt": "2026-12-01T00:05:56.128Z",
    "closedAt": null,
    "closedReason": null,
    "prices": [
@@ -4558,7 +4558,7 @@
    "releasedAt": "2026-11-30T10:49:42.319Z",
    "notBefore": "2026-11-30T10:49:01.958Z",
    "firstSeenAt": "2026-11-30T10:49:42.319Z",
-   "lastSeenAt": "2026-11-30T23:50:56.059Z",
+   "lastSeenAt": "2026-12-01T00:05:56.128Z",
    "closedAt": null,
    "closedReason": null,
    "prices": [
@@ -4628,13 +4628,17 @@
    "releasedAt": "2026-11-30T10:49:42.319Z",
    "notBefore": "2026-11-30T10:49:01.958Z",
    "firstSeenAt": "2026-11-30T10:49:42.319Z",
-   "lastSeenAt": "2026-11-30T23:50:56.059Z",
+   "lastSeenAt": "2026-12-01T00:05:56.128Z",
    "closedAt": null,
    "closedReason": null,
    "prices": [
     {
      "at": "2026-11-30T10:49:42.319Z",
      "price": 60
+    },
+    {
+     "at": "2026-12-01T00:05:56.128Z",
+     "price": 70
     }
    ]
   },
@@ -4742,7 +4746,7 @@
    "releasedAt": "2026-11-30T14:19:48.433Z",
    "notBefore": "2026-11-30T14:04:47.667Z",
    "firstSeenAt": "2026-11-30T14:19:48.433Z",
-   "lastSeenAt": "2026-11-30T23:50:56.059Z",
+   "lastSeenAt": "2026-12-01T00:05:56.128Z",
    "closedAt": null,
    "closedReason": null,
    "prices": [
@@ -4978,7 +4982,7 @@
    "releasedAt": "2026-11-30T23:50:56.059Z",
    "notBefore": "2026-11-30T23:35:56.044Z",
    "firstSeenAt": "2026-11-30T23:50:56.059Z",
-   "lastSeenAt": "2026-11-30T23:50:56.059Z",
+   "lastSeenAt": "2026-12-01T00:05:56.128Z",
    "closedAt": null,
    "closedReason": null,
    "prices": [
