@@ -10,9 +10,9 @@
   "slot": "morning"
  },
  "status": {
-  "scans": 1296,
-  "lastScanAt": "2026-12-02T12:24:59.122Z",
-  "lastOkAt": "2026-12-02T12:24:59.122Z",
+  "scans": 1297,
+  "lastScanAt": "2026-12-02T12:39:59.433Z",
+  "lastOkAt": "2026-12-02T12:39:59.433Z",
   "errors": 0,
   "errorAlertSent": false,
   "lastError": null
@@ -5436,7 +5436,7 @@
    "releasedAt": "2026-12-02T00:53:56.653Z",
    "notBefore": "2026-12-02T00:38:56.370Z",
    "firstSeenAt": "2026-12-02T00:53:56.653Z",
-   "lastSeenAt": "2026-12-02T12:24:59.122Z",
+   "lastSeenAt": "2026-12-02T12:39:59.433Z",
    "closedAt": null,
    "closedReason": null,
    "prices": [
@@ -5458,7 +5458,7 @@
    "releasedAt": "2026-12-02T00:53:56.653Z",
    "notBefore": "2026-12-02T00:38:56.370Z",
    "firstSeenAt": "2026-12-02T00:53:56.653Z",
-   "lastSeenAt": "2026-12-02T12:24:59.122Z",
+   "lastSeenAt": "2026-12-02T12:39:59.433Z",
    "closedAt": null,
    "closedReason": null,
    "prices": [
@@ -5644,6 +5644,28 @@
    "prices": [
     {
      "at": "2026-12-02T11:54:59.301Z",
+     "price": 55
+    }
+   ]
+  },
+  {
+   "id": "2026-12-08|afternoon|2026-12-02T12:39:59.433Z",
+   "date": "2026-12-08",
+   "period": "afternoon",
+   "time": "14:00",
+   "from": "14:00",
+   "to": "21:09",
+   "cur": "€",
+   "baseline": false,
+   "releasedAt": "2026-12-02T12:39:59.433Z",
+   "notBefore": "2026-12-02T12:24:59.122Z",
+   "firstSeenAt": "2026-12-02T12:39:59.433Z",
+   "lastSeenAt": "2026-12-02T12:39:59.433Z",
+   "closedAt": null,
+   "closedReason": null,
+   "prices": [
+    {
+     "at": "2026-12-02T12:39:59.433Z",
      "price": 55
     }
    ]
